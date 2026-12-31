@@ -3,7 +3,7 @@
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/hero-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/hero.svg">
   <source media="(prefers-color-scheme: light)" srcset="./cards/light/hero.svg">
-  <img src="./cards/dark/hero.svg" width="100%" alt="Shivam Kumar — making things that don&#x27;t feel real until made. (Shipping in Rust, TS &amp; Kotlin)">
+  <img src="./cards/dark/hero.svg" width="100%" alt="Shivam Kumar — making things that don&#x27;t feel real until made.">
 </picture>
 
 <picture>
@@ -188,4 +188,4 @@
 </picture>
 </a>
 
-<sub>Auto-updated daily via GitHub Actions · Last refresh: 2026-12-31 · Designed with custom dual-theme SVG cards (Light &amp; Dark adaptive).</sub>
+<sub>Refreshed daily by GitHub Actions · 2026-12-31</sub>

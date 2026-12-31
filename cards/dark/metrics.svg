@@ -1,50 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="146" viewBox="0 0 1200 146" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img">
   <defs>
-    
-    <linearGradient id="metrics-dark-d-spec" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="rgba(255,255,255,0.28)" stop-opacity="0"/>
-      <stop offset="28%" stop-color="rgba(255,255,255,0.28)" stop-opacity="0.85"/>
-      <stop offset="72%" stop-color="rgba(255,255,255,0.28)" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="rgba(255,255,255,0.28)" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="metrics-dark-d-clip">
-      <rect x="0.5" y="0.5" width="1199" height="145" rx="22"/>
-    </clipPath>
+    <filter id="g-1200x128" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft">
+        <feFuncA type="linear" slope="0.032"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="overlay"/>
+    </filter>
     
   </defs>
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    @keyframes floatMid {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(5px); }
-    }
-    @keyframes orbDrift {
-      0%, 100% { transform: translate(0px, 0px); }
-      50% { transform: translate(14px, -10px); }
-    }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
-    }
-    @keyframes eqA { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
-    @keyframes eqB { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.3); } }
-    @keyframes eqC { 0%, 100% { transform: scaleY(0.5); } 50% { transform: scaleY(0.95); } }
-    .float-slow { animation: floatSlow 6s ease-in-out infinite; }
-    .float-mid { animation: floatMid 7s ease-in-out infinite; }
-    .orb-drift { animation: orbDrift 11s ease-in-out infinite; }
-    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
-    .eq-a { transform-box: fill-box; transform-origin: center bottom; animation: eqA 1.1s ease-in-out infinite; }
-    .eq-b { transform-box: fill-box; transform-origin: center bottom; animation: eqB 0.9s ease-in-out infinite; }
-    .eq-c { transform-box: fill-box; transform-origin: center bottom; animation: eqC 1.3s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) {
-      .float-slow, .float-mid, .orb-drift, .pulse-dot, .eq-a, .eq-b, .eq-c { animation: none; }
-    }
-    
+    .sans { font-family: 'Helvetica Neue', Helvetica, Arial, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .mono { font-family: ui-monospace, 'SF Mono', SFMono-Regular, 'IBM Plex Mono', Menlo, Consolas, monospace; }
   </style>
   
     <!-- Card 1: Repos -->
@@ -71,4 +39,26 @@
     <rect x="836.0" y="72" width="147.3" height="10" rx="5" fill="#22d3ee"/><rect x="987.3" y="72" width="58.9" height="10" rx="5" fill="#818cf8"/><rect x="1050.2" y="72" width="58.9" height="10" rx="5" fill="#c084fc"/><rect x="1113.1" y="72" width="29.5" height="10" rx="5" fill="#34d399"/><rect x="1146.5" y="72" width="29.5" height="10" rx="5" fill="#fbbf24"/>
     <circle cx="840.0" cy="100" r="3.8" fill="#22d3ee"/><text x="848.0" y="104" class="mono" font-size="10.4" fill="#b6bdd0">JavaScript 45%</text><circle cx="954.0" cy="100" r="3.8" fill="#818cf8"/><text x="962.0" y="104" class="mono" font-size="10.4" fill="#b6bdd0">Kotlin 18%</text><circle cx="1068.0" cy="100" r="3.8" fill="#c084fc"/><text x="1076.0" y="104" class="mono" font-size="10.4" fill="#b6bdd0">Python 18%</text><circle cx="840.0" cy="119" r="3.8" fill="#34d399"/><text x="848.0" y="123" class="mono" font-size="10.4" fill="#b6bdd0">CSS 9%</text><circle cx="954.0" cy="119" r="3.8" fill="#fbbf24"/><text x="962.0" y="123" class="mono" font-size="10.4" fill="#b6bdd0">TypeScript 9%</text>
     
+    <rect x="0.5" y="0.5" width="1199" height="127" rx="6" fill="#2a2e34" stroke="#434952"/>
+    <line x1="230" y1="20" x2="230" y2="108" stroke="#373c44"/>
+    <line x1="480" y1="20" x2="480" y2="108" stroke="#373c44"/>
+    <line x1="720" y1="20" x2="720" y2="108" stroke="#373c44"/>
+
+    <text x="36" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#878b89">PUBLIC REPOS</text>
+    <text x="36" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#e4e3de">13</text>
+    <text x="36" y="106" class="mono" font-size="11" fill="#878b89">11 original · 2 forks</text>
+
+    <text x="262" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#878b89">CONTRIBUTIONS / 12M</text>
+    <text x="262" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#e4e3de">25</text>
+    <text x="262" y="106" class="mono" font-size="11" fill="#878b89">16 active days</text>
+
+    <text x="512" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#878b89">STREAKS &amp; STARS</text>
+    <text x="512" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#e4e3de">3<tspan font-size="22" font-weight="400" fill="#878b89">d</tspan></text>
+    <text x="512" y="106" class="mono" font-size="11" fill="#878b89">best · 2d now · ★ 2</text>
+
+    <text x="752" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#878b89">LANGUAGE MIX</text>
+    <rect x="752.0" y="58" width="183.6" height="10" rx="1.5" fill="#7d96a8"/><rect x="937.6" y="58" width="73.5" height="10" rx="1.5" fill="#9a958b"/><rect x="1013.1" y="58" width="73.5" height="10" rx="1.5" fill="#c98b5b"/><rect x="1088.5" y="58" width="36.7" height="10" rx="1.5" fill="#6f8f82"/><rect x="1127.3" y="58" width="36.7" height="10" rx="1.5" fill="#8e8296"/>
+    <rect x="752" y="88" width="7" height="7" fill="#7d96a8"/><text x="765" y="95" class="mono" font-size="11" fill="#b7b9b4">JavaScript 45%</text><rect x="892" y="88" width="7" height="7" fill="#9a958b"/><text x="905" y="95" class="mono" font-size="11" fill="#b7b9b4">Kotlin 18%</text><rect x="1032" y="88" width="7" height="7" fill="#c98b5b"/><text x="1045" y="95" class="mono" font-size="11" fill="#b7b9b4">Python 18%</text><rect x="752" y="106" width="7" height="7" fill="#6f8f82"/><text x="765" y="113" class="mono" font-size="11" fill="#b7b9b4">CSS 9%</text><rect x="892" y="106" width="7" height="7" fill="#8e8296"/><text x="905" y="113" class="mono" font-size="11" fill="#b7b9b4">TypeScript 9%</text>
+    
+  </g>
 </svg>
