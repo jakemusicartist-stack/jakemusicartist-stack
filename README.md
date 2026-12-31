@@ -7,48 +7,23 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/metrics-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/metrics-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/metrics.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/metrics.svg">
-  <img src="./cards/dark/metrics.svg" width="100%" alt="14 repos, 26 contributions.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/bento-mobile.svg">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/bento-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/bento.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/bento.svg">
+  <img src="./cards/dark/bento.svg" width="100%" alt="14 repositories, 26 contributions, 3d longest streak.">
 </picture>
 
-<p align="center">
-<a href="#desktop--spatial-ui"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/tile-0-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/tile-0-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/tile-0.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/tile-0.svg">
-  <img src="./cards/dark/tile-0.svg" width="32%" alt="Desktop &amp; Rust. Liquid-glass cursors, bars and native Windows shells.">
-</picture></a>
-<a href="#browser-superpowers"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/tile-1-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/tile-1-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/tile-1.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/tile-1.svg">
-  <img src="./cards/dark/tile-1.svg" width="32%" alt="Browser Lab. VisionOS new tabs &amp; zero-friction superpowers for the web.">
-</picture></a>
-<a href="#audio-ai--mobile"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/tile-2-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/tile-2-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/tile-2.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/tile-2.svg">
-  <img src="./cards/dark/tile-2.svg" width="32%" alt="Audio, AI &amp; Mobile. Offline music players, anti-slop design skills &amp; Kotlin apps.">
-</picture></a>
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/calendar-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/calendar-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/calendar.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/calendar.svg">
-  <img src="./cards/dark/calendar.svg" width="100%" alt="Activity ledger: 26 contributions.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/activity-mobile.svg">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/activity-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/activity.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/activity.svg">
+  <img src="./cards/dark/activity.svg" width="100%" alt="Activity dot matrix: 26 contributions across 16 active days.">
 </picture>
 
 ## Desktop & Spatial UI
-
-<sub>Native interfaces, glass optics, and smooth motion on Windows & the web.</sub>
+Native interfaces, glass optics, and smooth motion on Windows & the web.
 
 <a href="https://github.com/jakemusicartist-stack/glide">
 <picture>
@@ -81,8 +56,7 @@
 </a>
 
 ## Browser Superpowers
-
-<sub>Chrome extensions that strip friction and elevate everyday sites.</sub>
+Chrome extensions that strip friction and elevate everyday sites.
 
 <a href="https://github.com/jakemusicartist-stack/Instagrous">
 <picture>
@@ -125,8 +99,7 @@
 </a>
 
 ## Audio, AI & Mobile
-
-<sub>Local-first music tools, agent craft skills, and native Kotlin apps.</sub>
+Local-first music tools, agent craft skills, and native Kotlin apps.
 
 <a href="https://github.com/jakemusicartist-stack/Audible">
 <picture>
@@ -178,14 +151,6 @@
 </picture>
 </a>
 
-<a href="https://github.com/jakemusicartist-stack?tab=repositories">
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cards/dark/footer-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/footer-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/footer.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/footer.svg">
-  <img src="./cards/dark/footer.svg" width="100%" alt="Browse all 14 repositories on GitHub">
-</picture>
-</a>
+<br>
 
-<sub>Refreshed daily by GitHub Actions · 2026-12-31</sub>
+<p align="center"><sub><a href="https://github.com/jakemusicartist-stack">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/jakemusicartist-stack?tab=repositories">All 14 Repositories</a> &nbsp;·&nbsp; Updated 2026-12-31</sub></p>

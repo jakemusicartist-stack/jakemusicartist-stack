@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" role="img">
+  <defs>
+    
+    <linearGradient id="bento-dark-d-spec" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0"/>
+      <stop offset="22%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0.7"/>
+      <stop offset="78%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bento-dark-d-clip">
+      <rect x="0.5" y="0.5" width="1199" height="267" rx="24"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .num { font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) {
+      .ambient { animation: none !important; }
+    }
+  </style>
+  
+    <!-- Tile 1: Repositories -->
+    <rect x="0.5" y="0.5" width="386.7" height="148" rx="24" fill="#161617" stroke="rgba(255,255,255,0.08)"/>
+    <line x1="32" y1="1.1" x2="354.7" y2="1.1" stroke="url(#bento-dark-d-spec)" stroke-width="0.9"/>
+    <text x="193.3" y="80" text-anchor="middle" class="sf num" font-size="60" font-weight="600" letter-spacing="-0.035em" fill="#f5f5f7">14</text>
+    <text x="193.3" y="114" text-anchor="middle" class="sf" font-size="15" font-weight="400" fill="#86868b">Repositories</text>
+
+    <!-- Tile 2: Contributions -->
+    <rect x="406.7" y="0.5" width="386.7" height="148" rx="24" fill="#161617" stroke="rgba(255,255,255,0.08)"/>
+    <line x1="438.7" y1="1.1" x2="761.3" y2="1.1" stroke="url(#bento-dark-d-spec)" stroke-width="0.9"/>
+    <text x="600.0" y="80" text-anchor="middle" class="sf num" font-size="60" font-weight="600" letter-spacing="-0.035em" fill="#f5f5f7">26</text>
+    <text x="600.0" y="114" text-anchor="middle" class="sf" font-size="15" font-weight="400" fill="#86868b">Contributions</text>
+
+    <!-- Tile 3: Streak -->
+    <rect x="813.3" y="0.5" width="386.7" height="148" rx="24" fill="#161617" stroke="rgba(255,255,255,0.08)"/>
+    <line x1="845.3" y1="1.1" x2="1168" y2="1.1" stroke="url(#bento-dark-d-spec)" stroke-width="0.9"/>
+    <text x="1006.7" y="80" text-anchor="middle" class="sf num" font-size="60" font-weight="600" letter-spacing="-0.035em" fill="#f5f5f7">3d</text>
+    <text x="1006.7" y="114" text-anchor="middle" class="sf" font-size="15" font-weight="400" fill="#86868b">Longest streak</text>
+
+    <!-- macOS Storage-style Languages Bar -->
+    <rect x="0.5" y="166" width="1199" height="101" rx="24" fill="#161617" stroke="rgba(255,255,255,0.08)"/>
+    <line x1="36" y1="166.6" x2="1164" y2="166.6" stroke="url(#bento-dark-d-spec)" stroke-width="0.9"/>
+    <text x="40" y="186" class="sf" font-size="12" font-weight="500" fill="#86868b">Languages</text>
+    <text x="1160" y="186" text-anchor="end" class="sf" font-size="12" fill="#6e6e73">11 original  ·  2 forks  ·  &#9733; 2</text>
+    <rect x="40.0" y="198" width="500.0" height="10" rx="5" fill="#2997ff"/><rect x="545.0" y="198" width="200.0" height="10" rx="5" fill="#a1a1a6"/><rect x="750.0" y="198" width="200.0" height="10" rx="5" fill="#64d2ff"/><rect x="955.0" y="198" width="100.0" height="10" rx="5" fill="#bf5af2"/><rect x="1060.0" y="198" width="100.0" height="10" rx="5" fill="#ffd60a"/>
+    <circle cx="45" cy="233" r="4.5" fill="#2997ff"/><text x="56" y="237.5" class="sf" font-size="13.5" font-weight="500" fill="#f5f5f7">JavaScript <tspan font-weight="400" fill="#86868b">45%</tspan></text><circle cx="205.0" cy="233" r="4.5" fill="#a1a1a6"/><text x="216.0" y="237.5" class="sf" font-size="13.5" font-weight="500" fill="#f5f5f7">Kotlin <tspan font-weight="400" fill="#86868b">18%</tspan></text><circle cx="332.2" cy="233" r="4.5" fill="#64d2ff"/><text x="343.2" y="237.5" class="sf" font-size="13.5" font-weight="500" fill="#f5f5f7">Python <tspan font-weight="400" fill="#86868b">18%</tspan></text><circle cx="459.4" cy="233" r="4.5" fill="#bf5af2"/><text x="470.4" y="237.5" class="sf" font-size="13.5" font-weight="500" fill="#f5f5f7">CSS <tspan font-weight="400" fill="#86868b">9%</tspan></text><circle cx="562.0" cy="233" r="4.5" fill="#ffd60a"/><text x="573.0" y="237.5" class="sf" font-size="13.5" font-weight="500" fill="#f5f5f7">TypeScript <tspan font-weight="400" fill="#86868b">9%</tspan></text>
+    
+</svg>
