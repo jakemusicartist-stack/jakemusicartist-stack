@@ -3,55 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shivam Kumar · Apple HIG Profile Preview</title>
+  <title>Shivam Kumar · Apple 2-Column Bento Preview</title>
   <style>
-    :root { --bg: #000000; --fg: #f5f5f7; --muted: #86868b; --pill: rgba(255,255,255,0.08); --bd: rgba(255,255,255,0.10); }
-    :root[data-theme="light"] { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --pill: rgba(0,0,0,0.05); --bd: rgba(0,0,0,0.08); }
+    :root { --bg: #0a0c10; --fg: #f5f5f7; --muted: #a1a1aa; --pill: rgba(255,255,255,0.08); --bd: rgba(255,255,255,0.12); }
+    :root[data-theme="light"] { --bg: #f5f5f7; --fg: #1d1d1f; --muted: #6e6e73; --pill: rgba(0,0,0,0.05); --bd: rgba(0,0,0,0.09); }
     * { box-sizing: border-box; }
     body {
-      margin: 0; padding: 32px 20px 72px; background: var(--bg); color: var(--fg);
+      margin: 0; padding: 30px 20px 64px; background: var(--bg); color: var(--fg);
       font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased;
     }
     .toolbar {
-      max-width: 900px; margin: 0 auto 24px; display: flex; justify-content: space-between; align-items: center;
+      max-width: 910px; margin: 0 auto 20px; display: flex; justify-content: space-between; align-items: center;
       font-size: 12.5px; color: var(--muted);
     }
     button {
       appearance: none; border: 1px solid var(--bd); background: var(--pill); color: var(--fg);
       padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 12px; font-weight: 500;
     }
-    .wrap { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .wrap { max-width: 910px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .bento-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     img { width: 100%; height: auto; display: block; }
-    .row { margin-top: 8px; }
-    h2 { margin: 28px 0 4px; font-size: 24px; font-weight: 600; letter-spacing: -0.025em; }
-    .sub { margin: 0 0 10px; font-size: 15px; color: var(--muted); }
-    footer { text-align: center; margin-top: 32px; font-size: 12.5px; color: var(--muted); }
+    h3 { margin: 22px 0 2px; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+    .sub { margin: 0 0 8px; font-size: 13.5px; color: var(--muted); }
+    footer { text-align: center; margin-top: 22px; font-size: 12.5px; color: var(--muted); }
     footer a { color: var(--muted); text-decoration: none; }
-    footer a:hover { color: var(--fg); }
+    @media (max-width: 600px) { .bento-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <span>@jakemusicartist-stack · 14 repos · 26 contributions</span>
+    <span>@jakemusicartist-stack · 2-Column Apple Bento Preview</span>
     <div style="display:flex;gap:8px">
       <button onclick="toggleTheme()">Light / Dark</button>
       <button onclick="toggleWidth()">Mobile / Desktop</button>
     </div>
   </div>
   <div class="wrap" id="wrap">
-    <img data-name="hero" src="./cards/dark/hero.svg" alt="Hero">
-    <img data-name="bento" src="./cards/dark/bento.svg" alt="Bento">
-    <img data-name="activity" src="./cards/dark/activity.svg" alt="Activity">
-    <h2>Desktop &amp; Spatial UI</h2><p class="sub">Native interfaces, glass optics, and smooth motion on Windows &amp; the web.</p><img class="row" data-name="project-glide" src="./cards/dark/project-glide.svg" alt="glide"><img class="row" data-name="project-smooth" src="./cards/dark/project-smooth.svg" alt="smooth"><img class="row" data-name="project-Apple-glass" src="./cards/dark/project-Apple-glass.svg" alt="Apple-glass"><h2>Browser Superpowers</h2><p class="sub">Chrome extensions that strip friction and elevate everyday sites.</p><img class="row" data-name="project-Instagrous" src="./cards/dark/project-Instagrous.svg" alt="Instagrous"><img class="row" data-name="project-New-tab-vision-pro" src="./cards/dark/project-New-tab-vision-pro.svg" alt="New-tab-vision-pro"><img class="row" data-name="project-youtube-premium-extension" src="./cards/dark/project-youtube-premium-extension.svg" alt="youtube-premium-extension"><img class="row" data-name="project-extension-downloader" src="./cards/dark/project-extension-downloader.svg" alt="extension-downloader"><h2>Audio, AI &amp; Mobile</h2><p class="sub">Local-first music tools, agent craft skills, and native Kotlin apps.</p><img class="row" data-name="project-Audible" src="./cards/dark/project-Audible.svg" alt="Audible"><img class="row" data-name="project-IconGenSkill" src="./cards/dark/project-IconGenSkill.svg" alt="IconGenSkill"><img class="row" data-name="project-spotified" src="./cards/dark/project-spotified.svg" alt="spotified"><img class="row" data-name="project-Regain" src="./cards/dark/project-Regain.svg" alt="Regain"><img class="row" data-name="project-Aegis" src="./cards/dark/project-Aegis.svg" alt="Aegis">
+    <img data-name="hero" data-resp="1" src="./cards/dark/hero.svg" alt="Hero">
+    <img data-name="overview" data-resp="1" src="./cards/dark/overview.svg" alt="Overview">
+    <h3>Desktop &amp; Spatial UI</h3><p class="sub">Native interfaces, glass optics, and smooth motion on Windows &amp; the web.</p><div class="bento-grid"><a href="https://github.com/jakemusicartist-stack/glide"><img data-name="project-glide" src="./cards/dark/project-glide.svg" alt="glide"></a><a href="https://github.com/jakemusicartist-stack/smooth"><img data-name="project-smooth" src="./cards/dark/project-smooth.svg" alt="smooth"></a><a href="https://github.com/jakemusicartist-stack/Apple-glass"><img data-name="project-Apple-glass" src="./cards/dark/project-Apple-glass.svg" alt="Apple-glass"></a></div><h3>Browser Superpowers</h3><p class="sub">Chrome extensions that strip friction and elevate everyday sites.</p><div class="bento-grid"><a href="https://github.com/jakemusicartist-stack/Instagrous"><img data-name="project-Instagrous" src="./cards/dark/project-Instagrous.svg" alt="Instagrous"></a><a href="https://github.com/jakemusicartist-stack/New-tab-vision-pro"><img data-name="project-New-tab-vision-pro" src="./cards/dark/project-New-tab-vision-pro.svg" alt="New-tab-vision-pro"></a><a href="https://github.com/jakemusicartist-stack/youtube-premium-extension"><img data-name="project-youtube-premium-extension" src="./cards/dark/project-youtube-premium-extension.svg" alt="youtube-premium-extension"></a><a href="https://github.com/jakemusicartist-stack/extension-downloader"><img data-name="project-extension-downloader" src="./cards/dark/project-extension-downloader.svg" alt="extension-downloader"></a></div><h3>Audio, AI &amp; Mobile</h3><p class="sub">Local-first music tools, agent craft skills, and native Kotlin apps.</p><div class="bento-grid"><a href="https://github.com/jakemusicartist-stack/Audible"><img data-name="project-Audible" src="./cards/dark/project-Audible.svg" alt="Audible"></a><a href="https://github.com/jakemusicartist-stack/IconGenSkill"><img data-name="project-IconGenSkill" src="./cards/dark/project-IconGenSkill.svg" alt="IconGenSkill"></a><a href="https://github.com/jakemusicartist-stack/spotified"><img data-name="project-spotified" src="./cards/dark/project-spotified.svg" alt="spotified"></a><a href="https://github.com/jakemusicartist-stack/Regain"><img data-name="project-Regain" src="./cards/dark/project-Regain.svg" alt="Regain"></a><a href="https://github.com/jakemusicartist-stack/Aegis"><img data-name="project-Aegis" src="./cards/dark/project-Aegis.svg" alt="Aegis"></a></div>
+    <img data-name="activity" data-resp="1" src="./cards/dark/activity.svg" alt="Activity">
     <footer><a href="https://github.com/jakemusicartist-stack">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/jakemusicartist-stack?tab=repositories">All 14 Repositories</a> &nbsp;·&nbsp; Updated 2026-12-31</footer>
   </div>
   <script>
     let theme = 'dark', mobile = false;
     function sync() {
       document.documentElement.setAttribute('data-theme', theme);
-      document.getElementById('wrap').style.maxWidth = mobile ? '420px' : '900px';
+      document.getElementById('wrap').style.maxWidth = mobile ? '420px' : '910px';
       document.querySelectorAll('img[data-name]').forEach(img => {
-        img.src = `./cards/${theme}/${img.dataset.name}${mobile ? '-mobile' : ''}.svg`;
+        const sfx = (mobile && img.dataset.resp) ? '-mobile' : '';
+        img.src = `./cards/${theme}/${img.dataset.name}${sfx}.svg`;
       });
     }
     function toggleTheme() { theme = theme === 'dark' ? 'light' : 'dark'; sync(); }

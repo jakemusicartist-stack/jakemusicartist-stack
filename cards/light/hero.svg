@@ -1,55 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
   <defs>
     
-    <linearGradient id="hero-light-d-spec" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="rgba(255,255,255,0.95)" stop-opacity="0"/>
-      <stop offset="22%" stop-color="rgba(255,255,255,0.95)" stop-opacity="0.7"/>
-      <stop offset="78%" stop-color="rgba(255,255,255,0.95)" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="rgba(255,255,255,0.95)" stop-opacity="0"/>
+    <linearGradient id="hero-light-d-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f2f7"/>
+    </linearGradient>
+    <linearGradient id="hero-light-d-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.08)"/>
+      <stop offset="35%" stop-color="rgba(0,0,0,0.06)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.09)"/>
     </linearGradient>
     <clipPath id="hero-light-d-clip">
-      <rect x="0.5" y="0.5" width="1199" height="419" rx="28"/>
+      <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="26"/>
     </clipPath>
     
-    <linearGradient id="hero-light-d-wordmark" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="hero-light-d-title" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1d1d1f"/>
-      <stop offset="62%" stop-color="#424245"/>
-      <stop offset="100%" stop-color="#6e6e73"/>
+      <stop offset="60%" stop-color="#3a3a3c"/>
+      <stop offset="100%" stop-color="#636366"/>
     </linearGradient>
-    <radialGradient id="hero-light-d-glowA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0071e3" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0071e3" stop-opacity="0"/>
+    <radialGradient id="hero-light-d-orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="hero-light-d-glowB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#86868b" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#86868b" stop-opacity="0"/>
+    <radialGradient id="hero-light-d-orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0"/>
     </radialGradient>
     
   </defs>
   <style>
     .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .num { font-variant-numeric: tabular-nums; }
-    @media (prefers-reduced-motion: reduce) {
-      .ambient { animation: none !important; }
-    }
   </style>
   
-    <rect x="0.5" y="0.5" width="1199" height="419" rx="28" fill="#f5f5f7" stroke="rgba(0,0,0,0.06)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="26" fill="url(#hero-light-d-bg)"/>
     <g clip-path="url(#hero-light-d-clip)">
-      <!-- Keynote ambient horizon lighting -->
-      <ellipse cx="600" cy="18" rx="520" ry="210" fill="url(#hero-light-d-glowA)"/>
-      <ellipse cx="600" cy="430" rx="600" ry="180" fill="url(#hero-light-d-glowB)"/>
+      <!-- Restrained titanium & steel-blue ambient light sweep -->
+      <ellipse cx="960" cy="80" rx="440" ry="260" fill="url(#hero-light-d-orb1)"/>
+      <ellipse cx="1090" cy="240" rx="340" ry="200" fill="url(#hero-light-d-orb2)"/>
+      <ellipse cx="220" cy="-20" rx="360" ry="180" fill="url(#hero-light-d-orb2)"/>
 
-      <!-- Calm centered editorial hierarchy -->
-      <text x="600" y="114" text-anchor="middle" class="sf" font-size="16" font-weight="500" letter-spacing="0.01em" fill="#6e6e73">@jakemusicartist-stack</text>
+      <!-- Quiet pill eyebrow -->
+      <rect x="52" y="42" width="194" height="30" rx="15" fill="rgba(0,0,0,0.045)" stroke="rgba(0,0,0,0.08)"/>
+      <text x="149" y="61.5" text-anchor="middle" class="sf" font-size="12.5" font-weight="500" letter-spacing="0.01em" fill="#515154">jakemusicartist-stack</text>
 
-      <text x="600" y="220" text-anchor="middle" class="sf" font-size="96" font-weight="700" letter-spacing="-0.04em" fill="url(#hero-light-d-wordmark)">Shivam Kumar.</text>
+      <!-- Titanium gradient display wordmark -->
+      <text x="52" y="160" class="sf" font-size="78" font-weight="700" letter-spacing="-0.04em" fill="url(#hero-light-d-title)">Shivam Kumar.</text>
 
-      <text x="600" y="278" text-anchor="middle" class="sf" font-size="25" font-weight="400" letter-spacing="-0.015em" fill="#6e6e73">Life is fun while making something that doesn’t feel real until made.</text>
-
-      <!-- Whisper-quiet single meta line -->
-      <text x="600" y="346" text-anchor="middle" class="sf" font-size="14" font-weight="400" fill="#86868b">Desktop &amp; Spatial UI  ·  Browser Extensions  ·  Audio, AI &amp; Mobile</text>
+      <!-- Clean calm tagline -->
+      <text x="54" y="206" class="sf" font-size="21" font-weight="400" letter-spacing="-0.01em" fill="#515154">Life is fun while making something that doesn’t feel real until made.</text>
     </g>
-    <line x1="60" y1="1.1" x2="1140" y2="1.1" stroke="url(#hero-light-d-spec)" stroke-width="1"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="26" fill="none" stroke="url(#hero-light-d-rim)" stroke-width="1"/>
     
 </svg>

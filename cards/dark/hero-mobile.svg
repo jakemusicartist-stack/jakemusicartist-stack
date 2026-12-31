@@ -1,49 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="340" viewBox="0 0 440 340" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="276" viewBox="0 0 440 276" role="img">
   <defs>
     
-    <linearGradient id="hero-dark-m-spec" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0"/>
-      <stop offset="22%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0.7"/>
-      <stop offset="78%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="rgba(255,255,255,0.18)" stop-opacity="0"/>
+    <linearGradient id="hero-dark-m-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c212b"/>
+      <stop offset="100%" stop-color="#0d1016"/>
+    </linearGradient>
+    <linearGradient id="hero-dark-m-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.20)"/>
+      <stop offset="35%" stop-color="rgba(255,255,255,0.07)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.03)"/>
     </linearGradient>
     <clipPath id="hero-dark-m-clip">
-      <rect x="0.5" y="0.5" width="439" height="339" rx="26"/>
+      <rect x="0.75" y="0.75" width="438.5" height="274.5" rx="24"/>
     </clipPath>
     
-    <linearGradient id="hero-dark-m-wordmark" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="hero-dark-m-title" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="62%" stop-color="#d2d2d7"/>
-      <stop offset="100%" stop-color="#86868b"/>
+      <stop offset="60%" stop-color="#d4d4d8"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
     </linearGradient>
-    <radialGradient id="hero-dark-m-glowA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#2997ff" stop-opacity="0"/>
+    <radialGradient id="hero-dark-m-orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="hero-dark-m-glowB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a1a1a6" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#a1a1a6" stop-opacity="0"/>
+    <radialGradient id="hero-dark-m-orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
     </radialGradient>
     
   </defs>
   <style>
     .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .num { font-variant-numeric: tabular-nums; }
-    @media (prefers-reduced-motion: reduce) {
-      .ambient { animation: none !important; }
-    }
   </style>
   
-        <rect x="0.5" y="0.5" width="439" height="339" rx="26" fill="#0a0a0c" stroke="rgba(255,255,255,0.08)"/>
+        <rect x="0.75" y="0.75" width="438.5" height="274.5" rx="24" fill="url(#hero-dark-m-bg)"/>
         <g clip-path="url(#hero-dark-m-clip)">
-          <ellipse cx="220" cy="40" rx="220" ry="150" fill="url(#hero-dark-m-glowA)"/>
-          <ellipse cx="220" cy="340" rx="200" ry="120" fill="url(#hero-dark-m-glowB)"/>
-          <text x="220" y="96" text-anchor="middle" class="sf" font-size="14" font-weight="500" letter-spacing="0.01em" fill="#86868b">@jakemusicartist-stack</text>
-          <text x="220" y="160" text-anchor="middle" class="sf" font-size="52" font-weight="700" letter-spacing="-0.04em" fill="url(#hero-dark-m-wordmark)">Shivam</text>
-          <text x="220" y="210" text-anchor="middle" class="sf" font-size="52" font-weight="700" letter-spacing="-0.04em" fill="url(#hero-dark-m-wordmark)">Kumar.</text>
-          <text x="220" y="256" text-anchor="middle" class="sf" font-size="15.5" font-weight="400" fill="#86868b">Life is fun while making something</text>
-          <text x="220" y="279" text-anchor="middle" class="sf" font-size="15.5" font-weight="400" fill="#86868b">that doesn’t feel real until made.</text>
+          <ellipse cx="360" cy="40" rx="220" ry="180" fill="url(#hero-dark-m-orb1)"/>
+          <ellipse cx="90" cy="240" rx="180" ry="140" fill="url(#hero-dark-m-orb2)"/>
+
+          <rect x="28" y="34" width="182" height="28" rx="14" fill="rgba(255,255,255,0.065)" stroke="rgba(255,255,255,0.11)"/>
+          <text x="119" y="52.5" text-anchor="middle" class="sf" font-size="12" font-weight="500" fill="#a1a1aa">jakemusicartist-stack</text>
+
+          <text x="28" y="132" class="sf" font-size="50" font-weight="700" letter-spacing="-0.04em" fill="url(#hero-dark-m-title)">Shivam</text>
+          <text x="28" y="182" class="sf" font-size="50" font-weight="700" letter-spacing="-0.04em" fill="url(#hero-dark-m-title)">Kumar.</text>
+
+          <text x="28" y="218" class="sf" font-size="14.5" fill="#a1a1aa">Life is fun while making something</text>
+          <text x="28" y="239" class="sf" font-size="14.5" fill="#a1a1aa">that doesn’t feel real until made.</text>
         </g>
-        <line x1="36" y1="1.1" x2="404" y2="1.1" stroke="url(#hero-dark-m-spec)" stroke-width="1"/>
+        <rect x="0.75" y="0.75" width="438.5" height="274.5" rx="24" fill="none" stroke="url(#hero-dark-m-rim)" stroke-width="1"/>
         
 </svg>

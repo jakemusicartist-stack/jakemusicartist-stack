@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="266" viewBox="0 0 440 266" role="img">
+  <defs>
+    
+    <linearGradient id="ov-light-m-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8f9fb"/>
+    </linearGradient>
+    <linearGradient id="ov-light-m-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.08)"/>
+      <stop offset="35%" stop-color="rgba(0,0,0,0.06)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.09)"/>
+    </linearGradient>
+    <clipPath id="ov-light-m-clip">
+      <rect x="0.75" y="0.75" width="438.5" height="264.5" rx="22"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .num { font-variant-numeric: tabular-nums; }
+  </style>
+  
+        <rect x="0.75" y="0.75" width="438.5" height="118" rx="22" fill="url(#ov-light-m-bg)"/>
+        <rect x="0.75" y="0.75" width="438.5" height="118" rx="22" fill="none" stroke="url(#ov-light-m-rim)" stroke-width="1"/>
+        <text x="74" y="64" text-anchor="middle" class="sf num" font-size="38" font-weight="700" letter-spacing="-0.03em" fill="#1d1d1f">14</text>
+        <text x="74" y="92" text-anchor="middle" class="sf" font-size="12.5" fill="#515154">Repos</text>
+        <line x1="147" y1="26" x2="147" y2="94" stroke="rgba(0,0,0,0.07)"/>
+        <text x="220" y="64" text-anchor="middle" class="sf num" font-size="38" font-weight="700" letter-spacing="-0.03em" fill="#1d1d1f">26</text>
+        <text x="220" y="92" text-anchor="middle" class="sf" font-size="12.5" fill="#515154">Commits</text>
+        <line x1="293" y1="26" x2="293" y2="94" stroke="rgba(0,0,0,0.07)"/>
+        <text x="366" y="64" text-anchor="middle" class="sf num" font-size="38" font-weight="700" letter-spacing="-0.03em" fill="#1d1d1f">3d</text>
+        <text x="366" y="92" text-anchor="middle" class="sf" font-size="12.5" fill="#515154">Streak</text>
+
+        <rect x="0.75" y="132" width="438.5" height="133" rx="22" fill="url(#ov-light-m-bg)"/>
+        <rect x="0.75" y="132" width="438.5" height="133" rx="22" fill="none" stroke="url(#ov-light-m-rim)" stroke-width="1"/>
+        <text x="24" y="162" class="sf" font-size="13" font-weight="600" fill="#1d1d1f">Languages</text>
+        <rect x="24.0" y="176" width="170.9" height="10" rx="5" fill="#2563eb"/><rect x="198.9" y="176" width="68.4" height="10" rx="5" fill="#64748b"/><rect x="271.3" y="176" width="68.4" height="10" rx="5" fill="#0284c7"/><rect x="343.6" y="176" width="34.2" height="10" rx="5" fill="#7c3aed"/><rect x="381.8" y="176" width="34.2" height="10" rx="5" fill="#d97706"/>
+        <circle cx="28.5" cy="208" r="4.5" fill="#2563eb"/><text x="39" y="212" class="sf" font-size="12" font-weight="500" fill="#1d1d1f">JavaScript <tspan font-weight="400" fill="#515154">45%</tspan></text><circle cx="162.5" cy="208" r="4.5" fill="#64748b"/><text x="173" y="212" class="sf" font-size="12" font-weight="500" fill="#1d1d1f">Kotlin <tspan font-weight="400" fill="#515154">18%</tspan></text><circle cx="296.5" cy="208" r="4.5" fill="#0284c7"/><text x="307" y="212" class="sf" font-size="12" font-weight="500" fill="#1d1d1f">Python <tspan font-weight="400" fill="#515154">18%</tspan></text><circle cx="28.5" cy="232" r="4.5" fill="#7c3aed"/><text x="39" y="236" class="sf" font-size="12" font-weight="500" fill="#1d1d1f">CSS <tspan font-weight="400" fill="#515154">9%</tspan></text><circle cx="162.5" cy="232" r="4.5" fill="#d97706"/><text x="173" y="236" class="sf" font-size="12" font-weight="500" fill="#1d1d1f">TypeScript <tspan font-weight="400" fill="#515154">9%</tspan></text>
+        
+</svg>
