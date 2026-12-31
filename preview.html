@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shivam Kumar · GitHub Profile Preview</title>
+  <style>
+    :root { --bg: #06070a; --fg: #f4f6fb; --muted: #8b95ad; --pill: rgba(255,255,255,0.08); --bd: rgba(255,255,255,0.14); }
+    :root[data-theme="light"] { --bg: #eef2f7; --fg: #0f172a; --muted: #475569; --pill: rgba(15,23,42,0.06); --bd: rgba(15,23,42,0.12); }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 20px 60px; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; transition: background .25s ease, color .25s ease;
+    }
+    .toolbar {
+      max-width: 920px; margin: 0 auto 20px; display: flex; justify-content: space-between; align-items: center;
+      font-size: 13px; color: var(--muted);
+    }
+    button {
+      appearance: none; border: 1px solid var(--bd); background: var(--pill); color: var(--fg);
+      padding: 7px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 12px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    img { width: 100%; height: auto; display: block; border-radius: 20px; }
+    .card { margin-top: 8px; border-radius: 16px; }
+    h2 { margin: 22px 0 2px; font-size: 20px; letter-spacing: -0.3px; }
+    .sub { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+    @media (max-width: 600px) { .tiles { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>GitHub Profile Live Preview · @jakemusicartist-stack (13 repos, 25 contributions)</span>
+    <div style="display:flex;gap:8px">
+      <button onclick="toggleTheme()">Toggle Light / Dark</button>
+      <button onclick="toggleWidth()">Toggle Mobile / Desktop</button>
+    </div>
+  </div>
+  <div class="wrap" id="wrap">
+    <img data-name="hero" src="./cards/dark/hero.svg" alt="Hero">
+    <img data-name="metrics" src="./cards/dark/metrics.svg" alt="Metrics">
+    <div class="tiles"><img class="tile" data-name="tile-0" src="./cards/dark/tile-0.svg" alt="Desktop &amp; Rust."><img class="tile" data-name="tile-1" src="./cards/dark/tile-1.svg" alt="Browser Lab."><img class="tile" data-name="tile-2" src="./cards/dark/tile-2.svg" alt="Audio, AI &amp; Mobile."></div>
+    <img data-name="calendar" src="./cards/dark/calendar.svg" alt="Calendar">
+    <h2>Desktop &amp; Spatial UI</h2><p class="sub">Native interfaces, glass optics, and smooth motion on Windows &amp; the web.</p><img class="card" data-name="project-glide" src="./cards/dark/project-glide.svg" alt="glide"><img class="card" data-name="project-smooth" src="./cards/dark/project-smooth.svg" alt="smooth"><img class="card" data-name="project-Apple-glass" src="./cards/dark/project-Apple-glass.svg" alt="Apple-glass"><h2>Browser Superpowers</h2><p class="sub">Chrome extensions that strip friction and elevate everyday sites.</p><img class="card" data-name="project-Instagrous" src="./cards/dark/project-Instagrous.svg" alt="Instagrous"><img class="card" data-name="project-New-tab-vision-pro" src="./cards/dark/project-New-tab-vision-pro.svg" alt="New-tab-vision-pro"><img class="card" data-name="project-youtube-premium-extension" src="./cards/dark/project-youtube-premium-extension.svg" alt="youtube-premium-extension"><img class="card" data-name="project-extension-downloader" src="./cards/dark/project-extension-downloader.svg" alt="extension-downloader"><h2>Audio, AI &amp; Mobile</h2><p class="sub">Local-first music tools, agent craft skills, and native Kotlin apps.</p><img class="card" data-name="project-Audible" src="./cards/dark/project-Audible.svg" alt="Audible"><img class="card" data-name="project-IconGenSkill" src="./cards/dark/project-IconGenSkill.svg" alt="IconGenSkill"><img class="card" data-name="project-spotified" src="./cards/dark/project-spotified.svg" alt="spotified"><img class="card" data-name="project-Regain" src="./cards/dark/project-Regain.svg" alt="Regain"><img class="card" data-name="project-Aegis" src="./cards/dark/project-Aegis.svg" alt="Aegis">
+    <img data-name="footer" src="./cards/dark/footer.svg" alt="Footer">
+  </div>
+  <script>
+    let theme = 'dark';
+    let mobile = false;
+    function sync() {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('wrap').style.maxWidth = mobile ? '420px' : '920px';
+      document.querySelectorAll('img[data-name]').forEach(img => {
+        const suffix = mobile ? '-mobile' : '';
+        img.src = `./cards/${theme}/${img.dataset.name}${suffix}.svg`;
+      });
+    }
+    function toggleTheme() { theme = theme === 'dark' ? 'light' : 'dark'; sync(); }
+    function toggleWidth() { mobile = !mobile; sync(); }
+  </script>
+</body>
+</html>

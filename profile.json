@@ -1,0 +1,191 @@
+{
+  "username": "jakemusicartist-stack",
+  "name": "Shivam Kumar",
+  "handle": "@jakemusicartist-stack",
+  "headline": "making things that don't feel real until made.",
+  "status": "Shipping in Rust, TS & Kotlin",
+  "stack": [
+    "Rust",
+    "TypeScript",
+    "Kotlin",
+    "JavaScript",
+    "Python",
+    "Electron"
+  ],
+  "tiles": [
+    {
+      "eyebrow": "01 · SYSTEMS",
+      "title": "Desktop & Rust.",
+      "lines": [
+        "Liquid-glass cursors, bars",
+        "and native Windows shells."
+      ],
+      "target": "#desktop--spatial-ui",
+      "accent": "cyan",
+      "icon": "window"
+    },
+    {
+      "eyebrow": "02 · EXTENSIONS",
+      "title": "Browser Lab.",
+      "lines": [
+        "VisionOS new tabs & zero-friction",
+        "superpowers for the web."
+      ],
+      "target": "#browser-superpowers",
+      "accent": "violet",
+      "icon": "sparkles"
+    },
+    {
+      "eyebrow": "03 · CRAFT",
+      "title": "Audio, AI & Mobile.",
+      "lines": [
+        "Offline music players, anti-slop",
+        "design skills & Kotlin apps."
+      ],
+      "target": "#audio-ai--mobile",
+      "accent": "emerald",
+      "icon": "wave"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desktop--spatial-ui",
+      "title": "Desktop & Spatial UI",
+      "subtitle": "Native interfaces, glass optics, and smooth motion on Windows & the web."
+    },
+    {
+      "id": "browser-superpowers",
+      "title": "Browser Superpowers",
+      "subtitle": "Chrome extensions that strip friction and elevate everyday sites."
+    },
+    {
+      "id": "audio-ai--mobile",
+      "title": "Audio, AI & Mobile",
+      "subtitle": "Local-first music tools, agent craft skills, and native Kotlin apps."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "glide",
+      "title": "glide",
+      "description": "A Windows cursor that glides—crafted in liquid glass, metal, ink, or clay.",
+      "stack": "Rust · Windows",
+      "badge": "FEATURED",
+      "section": "desktop--spatial-ui",
+      "accent": "cyan",
+      "icon": "cursor",
+      "is_fork": true
+    },
+    {
+      "slug": "smooth",
+      "title": "smooth",
+      "description": "A bar, home panel, Start menu, and window switcher for Windows 11.",
+      "stack": "Rust · Win11",
+      "badge": "DESKTOP SHELL",
+      "section": "desktop--spatial-ui",
+      "accent": "blue",
+      "icon": "window",
+      "is_fork": true
+    },
+    {
+      "slug": "Apple-glass",
+      "title": "Apple-glass",
+      "description": "Optical liquid-glass UI surface experiments and refraction studies.",
+      "stack": "TypeScript",
+      "badge": "LAB",
+      "section": "desktop--spatial-ui",
+      "accent": "indigo",
+      "icon": "layers"
+    },
+    {
+      "slug": "Instagrous",
+      "title": "Instagrous",
+      "description": "Chrome extension that unlocks superpowers while browsing Instagram.",
+      "stack": "JavaScript · MV3",
+      "badge": "EXTENSION",
+      "section": "browser-superpowers",
+      "accent": "violet",
+      "icon": "sparkles"
+    },
+    {
+      "slug": "New-tab-vision-pro",
+      "title": "New-tab-vision-pro",
+      "description": "VisionOS-inspired Chrome new tab with glassmorphism, bookmarks & history.",
+      "stack": "JavaScript · CSS",
+      "badge": "SPATIAL UI",
+      "section": "browser-superpowers",
+      "accent": "cyan",
+      "icon": "globe"
+    },
+    {
+      "slug": "youtube-premium-extension",
+      "title": "youtube-premium-extension",
+      "description": "Distraction-free YouTube dashboard with custom branding & ad controls.",
+      "stack": "JavaScript",
+      "badge": "MOST STARRED",
+      "section": "browser-superpowers",
+      "accent": "amber",
+      "icon": "play"
+    },
+    {
+      "slug": "extension-downloader",
+      "title": "extension-downloader",
+      "description": "Download any Chrome extension's source code directly from the browser.",
+      "stack": "JavaScript",
+      "badge": "UTILITY",
+      "section": "browser-superpowers",
+      "accent": "blue",
+      "icon": "download"
+    },
+    {
+      "slug": "Audible",
+      "title": "Audible",
+      "description": "Offline-first local music player with blazing speed & glassmorphism UI.",
+      "stack": "Electron · Vite",
+      "badge": "AUDIO",
+      "section": "audio-ai--mobile",
+      "accent": "emerald",
+      "icon": "wave"
+    },
+    {
+      "slug": "IconGenSkill",
+      "title": "IconGenSkill",
+      "description": "An AI agent skill for crafting sharp logos and icons with zero AI slop.",
+      "stack": "Python · AI Skill",
+      "badge": "SKILL",
+      "section": "audio-ai--mobile",
+      "accent": "violet",
+      "icon": "compass"
+    },
+    {
+      "slug": "spotified",
+      "title": "spotified",
+      "description": "Download Spotify tracks & playlists as MP3s with metadata & album art.",
+      "stack": "Python",
+      "badge": "OPEN SOURCE",
+      "section": "audio-ai--mobile",
+      "accent": "emerald",
+      "icon": "music"
+    },
+    {
+      "slug": "Regain",
+      "title": "Regain",
+      "description": "Focused native Android experience crafted in Kotlin.",
+      "stack": "Kotlin · Android",
+      "badge": "MOBILE",
+      "section": "audio-ai--mobile",
+      "accent": "cyan",
+      "icon": "phone"
+    },
+    {
+      "slug": "Aegis",
+      "title": "Aegis",
+      "description": "Clean native Android utility built in Kotlin.",
+      "stack": "Kotlin · Android",
+      "badge": "MOBILE",
+      "section": "audio-ai--mobile",
+      "accent": "blue",
+      "icon": "shield"
+    }
+  ]
+}
