@@ -19,7 +19,7 @@
         <rect x="0.5" y="0.5" width="439" height="439" rx="6" fill="#e4e2dc" stroke="#bdb9b0"/>
         <!-- Top index rule -->
         <text x="24" y="31" class="mono" font-size="10" letter-spacing="1.2" fill="#727370">INDEX / 2026</text>
-        <text x="416" y="31" text-anchor="end" class="mono" font-size="10" letter-spacing="0.8" fill="#727370">13 REPOS · 25 COMMITS</text>
+        <text x="416" y="31" text-anchor="end" class="mono" font-size="10" letter-spacing="0.8" fill="#727370">14 REPOS · 26 COMMITS</text>
         <line x1="24" y1="44" x2="416" y2="44" stroke="#cdc9c1"/>
 
         <text x="24" y="106" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#242629">Shivam</text>
@@ -45,21 +45,10 @@
 <circle cx="144.6" cy="227.1" r="2.8" fill="#4f687a"/>
 <circle cx="220.0" cy="268.0" r="4.5" fill="#e4e2dc" stroke="#9e5c33" stroke-width="1.3"/>
 
-          <rect x="24" y="240" width="62" height="26" rx="13" fill="rgba(255,255,255,0.92)" stroke="rgba(15,23,42,0.10)"/><text x="55.0" y="257" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Rust</text><rect x="94" y="240" width="106" height="26" rx="13" fill="rgba(255,255,255,0.92)" stroke="rgba(15,23,42,0.10)"/><text x="147.0" y="257" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">TypeScript</text><rect x="208" y="240" width="74" height="26" rx="13" fill="rgba(255,255,255,0.92)" stroke="rgba(15,23,42,0.10)"/><text x="245.0" y="257" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Kotlin</text><rect x="290" y="240" width="106" height="26" rx="13" fill="rgba(255,255,255,0.92)" stroke="rgba(15,23,42,0.10)"/><text x="343.0" y="257" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">JavaScript</text><rect x="24" y="274" width="74" height="26" rx="13" fill="rgba(255,255,255,0.92)" stroke="rgba(15,23,42,0.10)"/><text x="61.0" y="291" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Python</text><rect x="106" y="274" width="90" height="26" rx="13" fill="rgba(255,255,255,0.92)" stroke="rgba(15,23,42,0.10)"/><text x="151.0" y="291" text-anchor="middle" class="mono" font-size="11.5" font-weight="500" fill="#334155">Electron</text>
-
-          <!-- Compact liquid glass showcase strip -->
-          <g class="float-slow">
-            <rect x="24" y="330" width="392" height="102" rx="16" fill="url(#hero-light-m-glassCard)" stroke="rgba(15,23,42,0.10)"/>
-            <rect x="38" y="346" width="36" height="36" rx="10" fill="rgba(34,211,238,0.14)" stroke="rgba(34,211,238,0.35)"/>
-            <g transform="translate(45,353) scale(0.92)"><path fill="none" stroke="#22d3ee" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 4l13 7-5.5 2-2.5 5.5L5 4z"/><path fill="none" stroke="#22d3ee" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12.5 13l4.5 4.5"/></g>
-            <text x="86" y="362" class="sans" font-size="14" font-weight="600" fill="#0f172a">glide · Liquid Glass Cursor</text>
-            <text x="86" y="381" class="mono" font-size="11" fill="#64748b">Rust · Windows 11 · Glass / Metal / Ink</text>
-            <rect x="38" y="398" width="364" height="2" rx="1" fill="rgba(15,23,42,0.06)"/>
-            <rect x="38" y="398" width="160" height="2" rx="1" fill="url(#hero-light-m-chipBar)"/>
-            <text x="38" y="418" class="mono" font-size="11" fill="#64748b">14 public repos · 26 contributions this year</text>
-          </g>
-        </g>
-        <line x1="24" y1="1.2" x2="416" y2="1.2" stroke="url(#hero-light-m-spec)" stroke-width="1.2"/>
+        <line x1="24" y1="364" x2="416" y2="364" stroke="#cdc9c1"/>
+        <text x="24" y="390" class="sans" font-size="13.5" fill="#4e5052">Life is fun while making something that</text>
+        <text x="24" y="409" class="sans" font-size="13.5" fill="#4e5052">doesn’t feel real until made.</text>
+        <text x="24" y="427" class="mono" font-size="9.5" fill="#727370">RUST · TS · KOTLIN · JS · PYTHON · ELECTRON</text>
         
   </g>
 </svg>

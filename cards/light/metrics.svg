@@ -14,30 +14,7 @@
     .sans { font-family: 'Helvetica Neue', Helvetica, Arial, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
     .mono { font-family: ui-monospace, 'SF Mono', SFMono-Regular, 'IBM Plex Mono', Menlo, Consolas, monospace; }
   </style>
-  
-    <!-- Card 1: Repos -->
-    <rect x="0.5" y="0.5" width="388.0" height="145" rx="20" fill="#ffffff" stroke="rgba(15,23,42,0.10)"/>
-    <line x1="22" y1="1.2" x2="366.0" y2="1.2" stroke="url(#metrics-light-d-spec)" stroke-width="1"/>
-    <text x="28" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.0" fill="#64748b">SHIPPED REPOS</text>
-    <text x="28" y="92" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#0f172a">14</text>
-    <text x="108" y="88" class="mono" font-size="12" fill="#64748b">public</text>
-    <text x="28" y="121" class="mono" font-size="12" fill="#334155">11 original  ·  2 forks  ·  ★ 2 stars</text>
-
-    <!-- Card 2: Contributions -->
-    <rect x="406.0" y="0.5" width="388.0" height="145" rx="20" fill="#ffffff" stroke="rgba(15,23,42,0.10)"/>
-    <line x1="428.0" y1="1.2" x2="772.0" y2="1.2" stroke="url(#metrics-light-d-spec)" stroke-width="1"/>
-    <text x="434.0" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.0" fill="#64748b">CONTRIBUTIONS · 12M</text>
-    <text x="434.0" y="92" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#0f172a">26</text>
-    <text x="520.0" y="88" class="mono" font-size="12" fill="#64748b">this year</text>
-    <text x="434.0" y="121" class="mono" font-size="12" fill="#334155">16 active days  ·  3d longest  ·  2d streak</text>
-
-    <!-- Card 3: Language mix -->
-    <rect x="812.0" y="0.5" width="388.0" height="145" rx="20" fill="#ffffff" stroke="rgba(15,23,42,0.10)"/>
-    <line x1="834.0" y1="1.2" x2="1178" y2="1.2" stroke="url(#metrics-light-d-spec)" stroke-width="1"/>
-    <text x="836.0" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.0" fill="#64748b">LANGUAGE MIX</text>
-    <text x="836.0" y="58" class="sans" font-size="14" font-weight="500" fill="#334155">Across public repositories</text>
-    <rect x="836.0" y="72" width="147.3" height="10" rx="5" fill="#0284c7"/><rect x="987.3" y="72" width="58.9" height="10" rx="5" fill="#4f46e5"/><rect x="1050.2" y="72" width="58.9" height="10" rx="5" fill="#7c3aed"/><rect x="1113.1" y="72" width="29.5" height="10" rx="5" fill="#059669"/><rect x="1146.5" y="72" width="29.5" height="10" rx="5" fill="#d97706"/>
-    <circle cx="840.0" cy="100" r="3.8" fill="#0284c7"/><text x="848.0" y="104" class="mono" font-size="10.4" fill="#334155">JavaScript 45%</text><circle cx="954.0" cy="100" r="3.8" fill="#4f46e5"/><text x="962.0" y="104" class="mono" font-size="10.4" fill="#334155">Kotlin 18%</text><circle cx="1068.0" cy="100" r="3.8" fill="#7c3aed"/><text x="1076.0" y="104" class="mono" font-size="10.4" fill="#334155">Python 18%</text><circle cx="840.0" cy="119" r="3.8" fill="#059669"/><text x="848.0" y="123" class="mono" font-size="10.4" fill="#334155">CSS 9%</text><circle cx="954.0" cy="119" r="3.8" fill="#d97706"/><text x="962.0" y="123" class="mono" font-size="10.4" fill="#334155">TypeScript 9%</text>
+  <g filter="url(#g-1200x128)">
     
     <rect x="0.5" y="0.5" width="1199" height="127" rx="6" fill="#e4e2dc" stroke="#bdb9b0"/>
     <line x1="230" y1="20" x2="230" y2="108" stroke="#cdc9c1"/>
@@ -45,11 +22,11 @@
     <line x1="720" y1="20" x2="720" y2="108" stroke="#cdc9c1"/>
 
     <text x="36" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#727370">PUBLIC REPOS</text>
-    <text x="36" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#242629">13</text>
+    <text x="36" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#242629">14</text>
     <text x="36" y="106" class="mono" font-size="11" fill="#727370">11 original · 2 forks</text>
 
     <text x="262" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#727370">CONTRIBUTIONS / 12M</text>
-    <text x="262" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#242629">25</text>
+    <text x="262" y="84" class="sans" font-size="46" font-weight="600" letter-spacing="-1.6" fill="#242629">26</text>
     <text x="262" y="106" class="mono" font-size="11" fill="#727370">16 active days</text>
 
     <text x="512" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#727370">STREAKS &amp; STARS</text>

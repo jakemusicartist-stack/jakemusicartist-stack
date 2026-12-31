@@ -21,7 +21,7 @@
     <!-- Top archival masthead bar -->
     <text x="44" y="36" class="mono" font-size="11" letter-spacing="1.4" fill="#878b89">PROFILE MONOGRAPH  /  2026</text>
     <text x="600" y="36" text-anchor="middle" class="mono" font-size="11" letter-spacing="0.8" fill="#878b89">@jakemusicartist-stack</text>
-    <text x="1156" y="36" text-anchor="end" class="mono" font-size="11" letter-spacing="1.2" fill="#878b89">13 REPOS  ·  25 CONTRIBUTIONS</text>
+    <text x="1156" y="36" text-anchor="end" class="mono" font-size="11" letter-spacing="1.2" fill="#878b89">14 REPOS  ·  26 CONTRIBUTIONS</text>
     <line x1="44" y1="52" x2="1156" y2="52" stroke="#373c44"/>
 
     <!-- Vertical drafting divider -->
@@ -31,7 +31,8 @@
     <text x="44" y="160" class="sans" font-size="94" font-weight="700" letter-spacing="-3.6" fill="#e4e3de">Shivam</text>
     <text x="44" y="246" class="sans" font-size="94" font-weight="300" letter-spacing="-3.6" fill="#b7b9b4">Kumar<tspan fill="#c98b5b">.</tspan></text>
 
-          <text x="56" y="264" class="mono" font-size="12.5" fill="#7e879d">@jakemusicartist-stack  ·  14 public repos  ·  26 contributions</text>
+    <text x="48" y="294" class="sans" font-size="19" font-weight="400" letter-spacing="-0.2" fill="#b7b9b4">Life is fun while making something that</text>
+    <text x="48" y="320" class="sans" font-size="19" font-weight="400" letter-spacing="-0.2" fill="#b7b9b4">doesn’t feel real until made.</text>
 
     <!-- Right optical contour art -->
     <line x1="709.0" y1="206.0" x2="1121.0" y2="206.0" stroke="#434952" stroke-width="0.8"/>

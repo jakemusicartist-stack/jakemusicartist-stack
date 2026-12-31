@@ -11,7 +11,7 @@
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/metrics-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/metrics.svg">
   <source media="(prefers-color-scheme: light)" srcset="./cards/light/metrics.svg">
-  <img src="./cards/dark/metrics.svg" width="100%" alt="14 public repos, 26 contributions, 16 active days.">
+  <img src="./cards/dark/metrics.svg" width="100%" alt="14 repos, 26 contributions.">
 </picture>
 
 <p align="center">
@@ -43,7 +43,7 @@
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/calendar-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/calendar.svg">
   <source media="(prefers-color-scheme: light)" srcset="./cards/light/calendar.svg">
-  <img src="./cards/dark/calendar.svg" width="100%" alt="Contribution river: 26 public contributions (2025-12-28 to 2026-12-31).">
+  <img src="./cards/dark/calendar.svg" width="100%" alt="Activity ledger: 26 contributions.">
 </picture>
 
 ## Desktop & Spatial UI
@@ -184,7 +184,7 @@
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./cards/light/footer-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/footer.svg">
   <source media="(prefers-color-scheme: light)" srcset="./cards/light/footer.svg">
-  <img src="./cards/dark/footer.svg" width="100%" alt="Explore all 14 repositories on GitHub">
+  <img src="./cards/dark/footer.svg" width="100%" alt="Browse all 14 repositories on GitHub">
 </picture>
 </a>
 
