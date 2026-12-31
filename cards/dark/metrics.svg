@@ -51,7 +51,7 @@
     <rect x="0.5" y="0.5" width="388.0" height="145" rx="20" fill="#11131a" stroke="rgba(255,255,255,0.11)"/>
     <line x1="22" y1="1.2" x2="366.0" y2="1.2" stroke="url(#metrics-dark-d-spec)" stroke-width="1"/>
     <text x="28" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.0" fill="#7e879d">SHIPPED REPOS</text>
-    <text x="28" y="92" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f4f6fb">13</text>
+    <text x="28" y="92" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f4f6fb">14</text>
     <text x="108" y="88" class="mono" font-size="12" fill="#7e879d">public</text>
     <text x="28" y="121" class="mono" font-size="12" fill="#b6bdd0">11 original  ·  2 forks  ·  ★ 2 stars</text>
 
@@ -59,7 +59,7 @@
     <rect x="406.0" y="0.5" width="388.0" height="145" rx="20" fill="#11131a" stroke="rgba(255,255,255,0.11)"/>
     <line x1="428.0" y1="1.2" x2="772.0" y2="1.2" stroke="url(#metrics-dark-d-spec)" stroke-width="1"/>
     <text x="434.0" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.0" fill="#7e879d">CONTRIBUTIONS · 12M</text>
-    <text x="434.0" y="92" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f4f6fb">25</text>
+    <text x="434.0" y="92" class="sans" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f4f6fb">26</text>
     <text x="520.0" y="88" class="mono" font-size="12" fill="#7e879d">this year</text>
     <text x="434.0" y="121" class="mono" font-size="12" fill="#b6bdd0">16 active days  ·  3d longest  ·  2d streak</text>
 

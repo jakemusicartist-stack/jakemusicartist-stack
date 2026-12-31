@@ -105,7 +105,7 @@
             <text x="86" y="381" class="mono" font-size="11" fill="#64748b">Rust · Windows 11 · Glass / Metal / Ink</text>
             <rect x="38" y="398" width="364" height="2" rx="1" fill="rgba(15,23,42,0.06)"/>
             <rect x="38" y="398" width="160" height="2" rx="1" fill="url(#hero-light-m-chipBar)"/>
-            <text x="38" y="418" class="mono" font-size="11" fill="#64748b">13 public repos · 25 contributions this year</text>
+            <text x="38" y="418" class="mono" font-size="11" fill="#64748b">14 public repos · 26 contributions this year</text>
           </g>
         </g>
         <line x1="24" y1="1.2" x2="416" y2="1.2" stroke="url(#hero-light-m-spec)" stroke-width="1.2"/>

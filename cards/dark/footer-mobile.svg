@@ -55,7 +55,7 @@
   
         <rect x="0.5" y="0.5" width="439" height="123" rx="20" fill="#11131a" stroke="rgba(255,255,255,0.11)"/>
         <rect x="0.5" y="0.5" width="439" height="123" rx="20" fill="url(#footer-dark-m-grad)"/>
-        <text x="24" y="48" class="sans" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#f4f6fb">Explore all 13 repositories</text>
+        <text x="24" y="48" class="sans" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#f4f6fb">Explore all 14 repositories</text>
         <text x="24" y="74" class="mono" font-size="11.5" fill="#7e879d">@jakemusicartist-stack · updated 2026-12-31</text>
         <g transform="translate(390, 44)"><path fill="none" stroke="#f4f6fb" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13"/><path fill="none" stroke="#f4f6fb" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5"/></g>
         
